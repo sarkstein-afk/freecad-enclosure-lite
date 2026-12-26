@@ -1,5 +1,7 @@
 # FreeCAD Enclosure Lite (MIT)
 
+![FreeCAD Parametric Electronics Enclosures](https://sarkstein-afk.github.io/xuanchuang-3d-studio/assets/sku08_hero.jpg)
+
 Zero-GUI FreeCAD Python script that generates a watertight rounded hollow electronics box `.STL` from CLI dimensions.
 
 ## Usage
